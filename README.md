@@ -22,6 +22,10 @@ The project includes:
 
 ---
 
+## Live Demo
+
+https://titanic-survival-prediction-04.streamlit.app/
+
 ## Dataset
 
 The dataset used in this project is the famous Titanic dataset from Kaggle.
